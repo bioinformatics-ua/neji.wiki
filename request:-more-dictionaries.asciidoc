@@ -15,12 +15,12 @@ On the practical side, while a number of dictionaries, e.g.
     Molecular_Function_FUNC.tsv
     Biological_Process_PROC.tsv
 
-... are mentioned on the tutorial page (http://bioinformatics.ua.pt/neji/getstarted.html), only a few are available (provided in downloaded packages); e.g.
+are mentioned on the tutorial page (http://bioinformatics.ua.pt/neji/getstarted.html), only a few are available (provided in downloaded packages); e.g.
 
     Body_Part_Organ_or_Organ_Component_T023_ANAT.tsv
     Disease_or_Syndrome_T047_DISO.tsv
 
-... with a note in the TrigNER paper (http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3896761/) that "The responsibility for building such dictionaries is left to the user."
+with a note in the TrigNER paper (http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3896761/) that "The responsibility for building such dictionaries is left to the user."
 
 I realize that some of the authors' work may not be open-source (e.g. that from the BioLexicon: http://catalog.elra.info/product_info.php?products_id=1113), or limited in distribution by site-licence agreements (e.g. NLM UMLS ...).
 
