@@ -1,0 +1,31 @@
+Hello!  After considerable review of available (OSS) BioNLP tools, I've found Neji to be an ideally suited tool for bio-NER and concept mapping: intelligently designed, flexible, careful consideration to computational requirements (i.e. speed, threading), testing (various publications/tasks e.g. CHEMDNER), well-documented ...
+
+On the practical side, while a number of dictionaries, e.g.
+
+    jochem_CHED.tsv
+    Congenital_Abnormality_T019_DISO.tsv
+    Acquired_Abnormality_T020_DISO.tsv
+    Anatomical_Abnormality_T190_DISO.tsv
+    Sign_or_Symptom_T184_DISO.tsv
+    Cell_or_Molecular_Dysfunction_T049_DISO.tsv
+    Neoplastic_Process_T191_DISO.tsv
+    Mental_or_Behavioral_Dysfunction_T048_DISO.tsv
+    Disease_or_Syndrome_T047_DISO.tsv
+    Pathologic_Function_T046_DISO.tsv
+    Molecular_Function_FUNC.tsv
+    Biological_Process_PROC.tsv
+
+... are mentioned on the tutorial page (http://bioinformatics.ua.pt/neji/getstarted.html), only a few are available (provided in downloaded packages); e.g.
+
+    Body_Part_Organ_or_Organ_Component_T023_ANAT.tsv
+    Disease_or_Syndrome_T047_DISO.tsv
+
+... with a note in the TrigNER paper (http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3896761/) that "The responsibility for building such dictionaries is left to the user."
+
+I realize that some of the authors' work may not be open-source (e.g. that from the BioLexicon: http://catalog.elra.info/product_info.php?products_id=1113), or limited in distribution by site-licence agreements (e.g. NLM UMLS ...).
+
+Having said all that, to avoid duplicate effort -- which I'm guessing may be considerable -- would the authors (Campos et.al.) be willing to share more of their dictionaries here, or could Neji Users share their constructed dictionaries (or, how they went about locating and formatting such resources)?
+
+Given that this is the first post on this Wiki, I'm not overly-optimistic re: this request, but "nothing ventured. ..."
+
+Thanks, Victoria :-)
